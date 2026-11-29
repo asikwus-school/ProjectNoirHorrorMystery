@@ -1,4 +1,44 @@
 ﻿title: Monster_3
 ---
-This is the dialogue of monster 3. Write your dialogue here!
+-> What was your relationship to the victim?
+   <<jump ansRelationship3>>
+-> Where were you at the time of the crime?
+   <<jump ansTime3>>
+-> Anything else you can tell me about the incident?
+   <<jump ansAnything3>>
+===
+
+title: ansRelationship3
+position: -417,119
+---
+H: “We only spoke once. Nothing more.” 
+H: “Pity, she seemed like a nice girl.”
+-> What did you talk About?
+H: “Only boring work-related stuff. That’s all.”
+
+-> Next question
+<<jump Monster_3>>
+===
+title: ansTime3
+position: -63,239
+---
+T: “I was off that day, so I spent it in the forest.” 
+-> The forest?
+T: “Yeah…old habit.”
+T: “But I can assure you… I was miles away from the scene of the crime, at least.”
+
+-> Next
+
+<<jump Monster_3>>
+
+===
+title: ansAnything3
+position: 316,128
+---
+
+H: “Hm? Not really.” 
+H: “Might be a good idea to check in with N. They spent a lot of time together.” 
+
+-> Next
+<<jump Monster_3>>
 ===

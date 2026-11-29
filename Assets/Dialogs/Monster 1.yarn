@@ -1,4 +1,49 @@
-﻿title: Monster_1
+title: Monster_1
+position: -49,-54
 ---
-This is the dialogue of monster 1. Write your dialogue here!
+-> What was your relationship to the victim?
+   <<jump ansRelationship>>
+-> Where were you at the time of the crime?
+   <<jump ansTime>>
+-> Anything else you can tell me about the incident?
+   <<jump ansAnything>>
 ===
+
+title: ansRelationship
+position: -417,119
+---
+N: “Jane? We were pretty close.” 
+N: “For colleagues, I mean.” 
+n: “Not that close. We used to chat a lot during our breaks. Mostly Gossip.” 
+-> What did you usually gossip about?
+N: “Oh, just work stuff.”
+N: “Nothing serious, really.” 
+
+-> Next question
+<<jump Monster_1>>
+===
+title: ansTime
+position: -63,239
+---
+N: “I believe I was practicing playing the violin at that time.”
+-> By yourself?
+N: “I was alone, yes. But I did swing by the local luthier to get one of my strings changed.” 
+N: “I accidently broke one while playing.” 
+
+-> Next
+
+<<jump Monster_1>>
+
+===
+title: ansAnything
+position: 316,128
+---
+
+N: “I think T might be involved somehow. She and Jane had gotten into an argument a couple days earlier…” 
+-> Do you know about what?
+N: “I do not. Maybe it’s worth looking into?”
+
+-> Next
+<<jump Monster_1>>
+===
+
