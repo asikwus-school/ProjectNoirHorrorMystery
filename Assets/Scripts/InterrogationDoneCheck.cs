@@ -1,25 +1,33 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Serialization;
 using Yarn.Unity;
 
-public static class InterrogationDoneCheck
+public class InterrogationDoneCheck : MonoBehaviour
 {
     // [SerializeField] private DialogueRunner dialogueRunner;
-    private static bool monster1Done, monster2Done, monster3Done;
-    // public UnityEvent onAllDone;
+    [SerializeField] private List<InterrogationCheck> interrogationChecks;
+    public UnityEvent onAllDone;
 
-    [YarnCommand("mark")]
-    public static void MarkInterrogationDone(string interrogationName)
+    [YarnCommand("mark_interrogation_done")]
+    public void MarkInterrogationDone(string interrogationName)
     {
-        switch (interrogationName)
+        foreach (var interrogationCheck in interrogationChecks)
         {
-            case "monster 1": monster1Done = true; break;
-            case "monster 2": monster2Done = true; break;
-            case "monster 3": monster3Done = true; break;
-            default: Debug.LogError($"Couldn't mark {interrogationName} done."); break;
+            if (interrogationCheck.name == interrogationName)
+                interrogationCheck.done = true;
         }
-        // if (monster1Done&&monster2Done&&monster3Done)
-            // onAllDone?.Invoke();
+        if (interrogationChecks.TrueForAll(check => check.done))
+            onAllDone?.Invoke();
     }
+}
+
+[Serializable]
+public class InterrogationCheck
+{
+    public string name;
+    public bool done;
 }

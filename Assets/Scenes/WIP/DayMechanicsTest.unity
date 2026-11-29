@@ -207,8 +207,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 69556767}
+  - component: {fileID: 69556768}
   m_Layer: 0
-  m_Name: Dialogue Manager
+  m_Name: Interrogation Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -232,6 +233,40 @@ Transform:
   - {fileID: 1539182353}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &69556768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 69556766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8e50d01820e7db48b7efb25cfe750db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterrogationDoneCheck
+  interrogationChecks:
+  - name: Monster 1
+    done: 0
+  - name: Monster 2
+    done: 0
+  - name: Monster 3
+    done: 0
+  onAllDone:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 896608165}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1 &79224258
 GameObject:
   m_ObjectHideFlags: 0
@@ -481,7 +516,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000068491674}
+  m_AnchoredPosition: {x: 0, y: -0.000007810175}
   m_SizeDelta: {x: 0, y: 889.64}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &353537747
@@ -4558,7 +4593,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 707954029}
   m_Direction: 2
   m_Value: 0
-  m_Size: 0.99994665
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
