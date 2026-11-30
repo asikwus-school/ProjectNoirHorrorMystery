@@ -40,5 +40,6 @@ T: “I can’t be sure.”
 T: “But if anybody was with Jane at the time. It’s most likely N.” 
 
 -> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 <<jump Monster_2>>
 ===

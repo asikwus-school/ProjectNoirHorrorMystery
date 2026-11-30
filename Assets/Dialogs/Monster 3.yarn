@@ -40,5 +40,6 @@ H: “Hm? Not really.”
 H: “Might be a good idea to check in with N. They spent a lot of time together.” 
 
 -> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 <<jump Monster_3>>
 ===

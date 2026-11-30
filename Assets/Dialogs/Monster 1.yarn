@@ -44,6 +44,7 @@ N: “I think T might be involved somehow. She and Jane had gotten into an argum
 N: “I do not. Maybe it’s worth looking into?”
 
 -> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 <<jump Monster_1>>
 ===
 
