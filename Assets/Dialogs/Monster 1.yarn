@@ -1,6 +1,8 @@
 title: Monster_1
 position: -49,-54
 ---
+<<declare $reputation = 0>>
+
 -> What was your relationship to the victim?
    <<jump ansRelationship>>
 -> Where were you at the time of the crime?
@@ -18,7 +20,10 @@ n: “Not that close. We used to chat a lot during our breaks. Mostly Gossip.”
 -> What did you usually gossip about?
 N: “Oh, just work stuff.”
 N: “Nothing serious, really.” 
+<<set $reputation+= 1>>
 
+<<if $reputation > 3 >>
+<<endif>>
 -> Next question
 <<jump Monster_1>>
 ===
