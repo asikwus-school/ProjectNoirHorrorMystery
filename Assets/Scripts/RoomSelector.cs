@@ -11,26 +11,19 @@ public class RoomSelector : MonoBehaviour
     /// <summary>
     /// List with references to the subscenes.
     /// </summary>
-    private List<GameObject> subscenes;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        subscenes = new List<GameObject>();
-        for (int i = 0; i < transform.childCount; i++)
-        {
-            subscenes.Add(transform.GetChild(i).gameObject);
-        }
-    }
+    [SerializeField] private List<GameObject> subscenes = new List<GameObject>();
 
     public void SwitchSubscene(string subsceneName)
     {
-        subscenes.Find(subscene => subscene.name != subsceneName).SetActive(false);
         subscenes.Find(subscene => subscene.name == subsceneName).SetActive(true);
+        foreach (var subscene in subscenes.FindAll(subsceneElement => subsceneElement.name != subsceneName))
+        {
+            subscene.SetActive(false);
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        
     }
 }

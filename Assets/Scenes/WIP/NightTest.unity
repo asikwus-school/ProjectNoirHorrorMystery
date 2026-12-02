@@ -841,6 +841,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31cc6d17df446ed4bb157acd93f62a49, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomSelector
+  subscenes:
+  - {fileID: 1754154932}
+  - {fileID: 1577798031}
+  - {fileID: 602258180}
+  - {fileID: 1623558214}
 --- !u!1 &1516360632
 GameObject:
   m_ObjectHideFlags: 0
