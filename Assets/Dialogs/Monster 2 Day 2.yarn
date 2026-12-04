@@ -1,5 +1,6 @@
 title: Monster_2
 ---
+<<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 -> Ask about the mug
    <<jump ansMug2>>
 -> Ask about the glove
@@ -43,6 +44,5 @@ T: “I think H tossed it in there a couple days ago when we were getting lunch 
 T: “Apparently Jane had asked for it.” 
 
 -> Next
-<<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 <<jump Monster_2>>
 ===

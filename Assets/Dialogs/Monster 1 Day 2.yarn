@@ -1,7 +1,7 @@
 title: Monster_1
 position: -49,-54
 ---
-
+<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 -> Ask about mug of hot chocolate 
    <<jump ansMug>>
 -> Ask about glove 
@@ -68,7 +68,6 @@ position: 316,128
 N: “It looks familiar… But I can’t remember why.” 
 
 -> Next
-<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 <<jump Monster_1>>
 ===
 

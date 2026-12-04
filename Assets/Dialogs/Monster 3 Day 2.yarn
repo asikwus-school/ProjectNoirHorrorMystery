@@ -1,5 +1,6 @@
 ﻿title: Monster_3
 ---
+<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 -> Ask about the mug
    <<jump ansMug3>>
 -> Ask about the glove
@@ -37,7 +38,6 @@ H: “A cord?”
 H: “Another ‘clue’ of yours?” 
 
 -> Trust
-<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 <<jump Monster_3>>
 -> Press T said you threw it in there
 <<jump ansCordPress>>
@@ -50,6 +50,5 @@ title: ansCordPress
 H: “Oh. Maybe I did. So what?”
 
 -> Next
-<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 <<jump Monster_3>>
 ===
