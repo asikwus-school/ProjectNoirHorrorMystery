@@ -1,7 +1,6 @@
 title: Monster_1
 position: -49,-54
 ---
-<<declare $reputation = 0>>
 
 -> Ask about mug of hot chocolate 
    <<jump ansMug>>

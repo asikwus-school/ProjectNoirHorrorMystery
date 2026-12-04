@@ -1,7 +1,6 @@
 ﻿title: Monster_1_Day_1
 position: -49,-54
 ---
-<<declare $reputation = 0>>
 
 -> What was your relationship to the victim?  
    <<jump ansRelation>>
