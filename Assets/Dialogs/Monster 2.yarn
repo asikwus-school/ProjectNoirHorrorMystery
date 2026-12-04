@@ -1,43 +1,46 @@
 title: Monster_2
 ---
--> What was your relationship to the victim?
-   <<jump ansRelationship2>>
--> Where were you at the time of the crime?
-   <<jump ansTime2>>
--> Anything else you can tell me about the incident?
-   <<jump ansAnything2>>
+-> Ask about the mug
+   <<jump ansMug2>>
+-> Ask about the glove
+   <<jump ansGlove2>>
+-> AAsk about the cord
+   <<jump ansCord2>>
 ===
 
-title: ansRelationship2
+title: ansMug2
 position: -417,119
 ---
-T: “Well… To be honest, we didn’t really get along most of the time.” 
-T: “She had no appreciation for my work!”
-T: “But obviously I would never go that far! If...” 
-T: “If that is what you are thinking…” 
+T: “What?”
+T: “Well, the mug is not familiar to me…” 
+T: “So most likely Janes? But...”
+T: “I didn’t think Jane liked chocolate… She basically bullied me into drinking coffee like everyone else.” 
 
 -> Next question
 <<jump Monster_2>>
 ===
-title: ansTime2
+title: ansGlove2
 position: -63,239
 ---
-T: “I was doing some last-minute paperwork with two other collogues. They can confirm my presence!” 
+T: “Oh!” 
+T: “That’s mine! I’ve been looking for that!”
+T: “Wait…” 
+T: “You found it in her office? She must have stolen it… Can I have it back?”
+-> Not yet its evidence
+T: “Oh, right.” 
 
 -> Next
 
 <<jump Monster_2>>
 
 ===
-title: ansAnything2
+title: ansCord2
 position: 316,128
 ---
 
-T: “Um… I know N was teaching Jane how to play the violin.” 
-T: “They’d usually do it past work hours.” 
--> You think that might have something to do with Janes death? 
-T: “I can’t be sure.”
-T: “But if anybody was with Jane at the time. It’s most likely N.” 
+T: “Hmm… ”
+T: “I think H tossed it in there a couple days ago when we were getting lunch together.” 
+T: “Apparently Jane had asked for it.” 
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 2">>

@@ -1,43 +1,53 @@
 ﻿title: Monster_3
 ---
--> What was your relationship to the victim?
-   <<jump ansRelationship3>>
--> Where were you at the time of the crime?
-   <<jump ansTime3>>
--> Anything else you can tell me about the incident?
-   <<jump ansAnything3>>
+-> Ask about the mug
+   <<jump ansMug3>>
+-> Ask about the glove
+   <<jump ansGlove3>>
+-> Ask about the cord
+   <<jump ansCord3>>
 ===
 
-title: ansRelationship3
+title: ansMug3
 position: -417,119
 ---
-H: “We only spoke once. Nothing more.” 
-H: “Pity, she seemed like a nice girl.”
--> What did you talk About?
-H: “Only boring work-related stuff. That’s all.”
+H: “I don’t know.”
+H: “As I’ve said. I didn’t know Jane that well, sorry.” 
 
 -> Next question
 <<jump Monster_3>>
 ===
-title: ansTime3
+title: ansGlove3
 position: -63,239
 ---
-T: “I was off that day, so I spent it in the forest.” 
--> The forest?
-T: “Yeah…old habit.”
-T: “But I can assure you… I was miles away from the scene of the crime, at least.”
+H: “That’s T’s.”
+H: “Obviously.” 
+H: “Do you seriously need to ask? Weird with it being in her office, though.”
 
 -> Next
 
 <<jump Monster_3>>
 
 ===
-title: ansAnything3
+title: ansCord3
 position: 316,128
 ---
 
-H: “Hm? Not really.” 
-H: “Might be a good idea to check in with N. They spent a lot of time together.” 
+H: “A cord?” 
+H: “Another ‘clue’ of yours?” 
+
+-> Trust
+<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
+<<jump Monster_3>>
+-> Press T said you threw it in there
+<<jump ansCordPress>>
+===
+
+title: ansCordPress
+
+---
+
+H: “Oh. Maybe I did. So what?”
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 3">>
