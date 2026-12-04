@@ -1,0 +1,46 @@
+﻿title: Monster_3_day_1
+---
+-> What was your relationship to the victim? 
+   <<jump ansRelationship3>>
+-> Where were you at the time of the crime? 
+   <<jump ansTime3>>
+-> Anything else you can tell me about the incident?  
+   <<jump ansAnything3>>
+===
+
+title: ansRelationship3
+position: -417,119
+---
+H: “We only spoke once. Nothing more.” 
+H: “Pity, she seemed like a nice girl.” 
+-> What did you talk about
+H: “Only boring work-related stuff. That’s all.”
+
+-> Next question
+<<jump Monster_3_day_1>>
+===
+title: ansTime3
+position: -63,239
+---
+H:“I was off that day, so I spent it in the forest.” 
+-> The forest?
+H: “Yeah…old habit. But I can assure you…”
+H: “I was miles away from the scene of the crime, at least.”
+
+-> Next
+
+<<jump Monster_3_day_1>>
+
+===
+title: ansAnything3
+position: 316,128
+---
+
+H: “Hm?” 
+H: “Not really. Might be a good idea to check in with N.”
+H: “They spent a lot of time together.”
+
+-> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
+<<jump Monster_3>>
+===

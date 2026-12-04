@@ -1,0 +1,53 @@
+﻿title: Monster_1_Day_1
+position: -49,-54
+---
+<<declare $reputation = 0>>
+
+-> What was your relationship to the victim?  
+   <<jump ansRelation>>
+-> Where were you at the time of the crime?
+   <<jump ansTime>>
+-> Anything else you can tell me about the incident?  
+   <<jump ansAnything>>
+===
+
+title: ansRelation
+position: -417,119
+---
+N: “Jane? We were pretty close.” 
+N: “For colleges, I mean. Not that close.”
+N: “We used to chat a lot during our breaks. Mostly Gossip.” 
+<<set $reputation+= 1>>
+
+<<if $reputation > 3 >>
+<<endif>>
+-> Trust
+<<jump Monster_1_Day_1>>
+
+===
+
+title: ansTime
+position: -63,239
+---
+N: “I believe I was practicing playing the violin at that time.”
+-> By yourself?
+N: “I was alone, yes. But I did swing by the local luthier to get one of my strings changed.” 
+N: “I accidently broke one while playing.” 
+-> Next
+
+<<jump Monster_1_Day_1>>
+
+===
+title: ansAnything
+position: 316,128
+---
+
+N: “I think T might be involved somehow.” 
+N: “She and Jane had gotten into an argument a couple days earlier…”
+-> Do you know about what? 
+N: “I do not. Maybe it’s worth looking into?”
+
+-> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
+<<jump Monster_1>>
+===
