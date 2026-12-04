@@ -3,50 +3,70 @@ position: -49,-54
 ---
 <<declare $reputation = 0>>
 
--> What was your relationship to the victim?
-   <<jump ansRelationship>>
--> Where were you at the time of the crime?
-   <<jump ansTime>>
--> Anything else you can tell me about the incident?
-   <<jump ansAnything>>
+-> Ask about mug of hot chocolate 
+   <<jump ansMug>>
+-> Ask about glove 
+   <<jump ansGlove>>
+-> Ask about cord 
+   <<jump ansCord>>
 ===
 
-title: ansRelationship
+title: ansMug
 position: -417,119
 ---
-N: “Jane? We were pretty close.” 
-N: “For colleagues, I mean.” 
-n: “Not that close. We used to chat a lot during our breaks. Mostly Gossip.” 
--> What did you usually gossip about?
-N: “Oh, just work stuff.”
-N: “Nothing serious, really.” 
+N: “A mug? Probably Janes?” 
+N: “Sorry. I don’t know what else to say about this…” 
 <<set $reputation+= 1>>
 
 <<if $reputation > 3 >>
 <<endif>>
--> Next question
+-> Trust
 <<jump Monster_1>>
+-> Press “I’ve heard you’ve hung out with her after hours sometimes.”
+<<jump ansHangout>>
+-> Lie “I’ve heard you and Jane got into a fight recently”
+
 ===
-title: ansTime
-position: -63,239
+
+title: ansHangout
+
 ---
-N: “I believe I was practicing playing the violin at that time.”
--> By yourself?
-N: “I was alone, yes. But I did swing by the local luthier to get one of my strings changed.” 
-N: “I accidently broke one while playing.” 
+N: “Oh… Yeah. Sometimes.”
+N: “We both liked music so, we practiced together.”
+
+-> Next
+<<jump Monster_1>>
+
+===
+
+title: ansFight
+
+---
+N: “What!? Who said that?” 
+N: “That’s a lie! We never fought.”
 
 -> Next
 
 <<jump Monster_1>>
 
 ===
-title: ansAnything
+
+title: ansGlove
+position: -63,239
+---
+N: “That must belong to T, right?” 
+N: “You know, with her being Gårdstomten?” 
+
+-> Next
+
+<<jump Monster_1>>
+
+===
+title: ansCord
 position: 316,128
 ---
 
-N: “I think T might be involved somehow. She and Jane had gotten into an argument a couple days earlier…” 
--> Do you know about what?
-N: “I do not. Maybe it’s worth looking into?”
+N: “It looks familiar… But I can’t remember why.” 
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
