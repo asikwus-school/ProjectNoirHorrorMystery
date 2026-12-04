@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Accuse.unity
     guid: 44df8ea317406104aa94c030f2456268
+  - enabled: 1
+    path: Assets/Scenes/Win.unity
+    guid: 7c2a169b55a3a6146a5a67fce0665b43
+  - enabled: 1
+    path: Assets/Scenes/Lose.unity
+    guid: dc707596ca1a6c74a8ef5833cf253274
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 9a178169ffe9773458204a5b8bca6e6e, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
