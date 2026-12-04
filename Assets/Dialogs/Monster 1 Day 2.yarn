@@ -11,7 +11,7 @@ position: -49,-54
 ===
 
 title: ansMug
-position: -417,119
+position: -356,64
 ---
 N: “A mug? Probably Janes?” 
 N: “Sorry. I don’t know what else to say about this…” 
@@ -24,10 +24,11 @@ N: “Sorry. I don’t know what else to say about this…”
 -> Press “I’ve heard you’ve hung out with her after hours sometimes.”
 <<jump ansHangout>>
 -> Lie “I’ve heard you and Jane got into a fight recently”
-
+<<jump ansFight>>
 ===
 
 title: ansHangout
+position: -208,294
 
 ---
 N: “Oh… Yeah. Sometimes.”
@@ -39,6 +40,7 @@ N: “We both liked music so, we practiced together.”
 ===
 
 title: ansFight
+position: -50,-278
 
 ---
 N: “What!? Who said that?” 
@@ -51,7 +53,7 @@ N: “That’s a lie! We never fought.”
 ===
 
 title: ansGlove
-position: -63,239
+position: 147,286
 ---
 N: “That must belong to T, right?” 
 N: “You know, with her being Gårdstomten?” 
@@ -62,7 +64,7 @@ N: “You know, with her being Gårdstomten?”
 
 ===
 title: ansCord
-position: 316,128
+position: 257,73
 ---
 
 N: “It looks familiar… But I can’t remember why.” 

@@ -14,7 +14,7 @@ title: ansRelation
 position: -417,119
 ---
 N: “Jane? We were pretty close.” 
-N: “For colleges, I mean. Not that close.”
+N: “For colleagues, I mean. Not that close.”
 N: “We used to chat a lot during our breaks. Mostly Gossip.” 
 <<set $reputation+= 1>>
 
