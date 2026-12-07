@@ -15,9 +15,11 @@ position: -356,64
 ---
 N: “A mug? Probably Janes?” 
 N: “Sorry. I don’t know what else to say about this…” 
-<<set $reputation+= 1>>
+<<if $NMood < 5>>
+   <<set $NMood += 1>>
+<<endif>>
 
-<<if $reputation > 3 >>
+<<if $NMood > 3 >>
 <<endif>>
 -> Trust
 <<jump Monster_1Day_2>>

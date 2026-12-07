@@ -15,7 +15,9 @@ position: -417,119
 N: “Jane? We were pretty close.” 
 N: “For colleagues, I mean. Not that close.”
 N: “We used to chat a lot during our breaks. Mostly Gossip.” 
-<<set $reputation+= 1>>
+<<if $NMood < 5>>
+<<set $NMood += 1>>
+<<endif>>
 
 <<if $reputation > 3 >>
 <<endif>>

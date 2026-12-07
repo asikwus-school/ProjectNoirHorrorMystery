@@ -1,4 +1,6 @@
 ﻿title: Start
 ---
-<<declare $reputation = 0>>
+<<declare $NMood = 0>>
+<<declare $TMood = 0>>
+<<declare $HMood = 0>>
 ===
