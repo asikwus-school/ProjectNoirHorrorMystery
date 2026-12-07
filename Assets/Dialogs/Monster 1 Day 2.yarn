@@ -1,4 +1,4 @@
-title: Monster_1
+title: Monster_1_Day_2
 position: -49,-54
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
@@ -20,7 +20,7 @@ N: “Sorry. I don’t know what else to say about this…”
 <<if $reputation > 3 >>
 <<endif>>
 -> Trust
-<<jump Monster_1>>
+<<jump Monster_1Day_2>>
 -> Press “I’ve heard you’ve hung out with her after hours sometimes.”
 <<jump ansHangout>>
 -> Lie “I’ve heard you and Jane got into a fight recently”
@@ -35,7 +35,7 @@ N: “Oh… Yeah. Sometimes.”
 N: “We both liked music so, we practiced together.”
 
 -> Next
-<<jump Monster_1>>
+<<jump Monster_1Day_2>>
 
 ===
 
@@ -48,7 +48,7 @@ N: “That’s a lie! We never fought.”
 
 -> Next
 
-<<jump Monster_1>>
+<<jump Monster_1Day_2>>
 
 ===
 
@@ -60,7 +60,7 @@ N: “You know, with her being Gårdstomten?”
 
 -> Next
 
-<<jump Monster_1>>
+<<jump Monster_1Day_2>>
 
 ===
 title: ansCord
@@ -70,6 +70,6 @@ position: 257,73
 N: “It looks familiar… But I can’t remember why.” 
 
 -> Next
-<<jump Monster_1>>
+<<jump Monster_1_Day_2>>
 ===
 

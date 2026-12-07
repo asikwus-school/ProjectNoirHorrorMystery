@@ -1,6 +1,5 @@
 ﻿title: Monster_2_Day_1
 ---
-<<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 -> What was your relationship to the victim? 
    <<jump ansRelationship2>>
 -> Where were you at the time of the crime? 
@@ -41,5 +40,6 @@ T: “She and Jane had gotten into an argument a couple days earlier…”
 T: “I do not. Maybe it’s worth looking into?” 
 
 -> Next
+<<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 <<jump Monster_2_Day_1>>
 ===
