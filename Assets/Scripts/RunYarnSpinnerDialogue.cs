@@ -13,12 +13,13 @@ public class RunYarnSpinnerDialogue : MonoBehaviour
 
     public void StartDialogue()
     {
-        onDialogueStart?.Invoke();
-        dialogueRunner.StartDialogue(node);
+        RunDialogue();
     }
-
-    public void StopDialogue()
+    private async YarnTask RunDialogue()
     {
-        dialogueRunner.Stop();
+        onDialogueStart?.Invoke();
+        await dialogueRunner.Stop();
+        await dialogueRunner.RunDialogue(node);
+        onDialogueStop?.Invoke();
     }
 }
