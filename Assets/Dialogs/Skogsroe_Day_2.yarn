@@ -1,4 +1,4 @@
-﻿title: Monster_3
+﻿title: Skogsroe_Day_2
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 -> Ask about the mug
@@ -16,7 +16,7 @@ H: “I don’t know.”
 H: “As I’ve said. I didn’t know Jane that well, sorry.” 
 
 -> Next question
-<<jump Monster_3>>
+<<jump Skogsroe_Day_2>>
 ===
 title: ansGlove3
 position: -63,239
@@ -27,7 +27,7 @@ H: “Do you seriously need to ask? Weird with it being in her office, though.�
 
 -> Next
 
-<<jump Monster_3>>
+<<jump Skogsroe_Day_2>>
 
 ===
 title: ansCord3
@@ -38,7 +38,7 @@ H: “A cord?”
 H: “Another ‘clue’ of yours?” 
 
 -> Trust
-<<jump Monster_3>>
+<<jump Skogsroe_Day_2>>
 -> Press T said you threw it in there
 <<jump ansCordPress>>
 ===
@@ -51,5 +51,5 @@ position: -2,-237
 H: “Oh. Maybe I did. So what?”
 
 -> Next
-<<jump Monster_3>>
+<<jump Skogsroe_Day_2>>
 ===

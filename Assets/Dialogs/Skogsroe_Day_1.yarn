@@ -1,4 +1,4 @@
-﻿title: Monster_3_Day_1
+﻿title: Skogsroe_Day_1
 ---
 -> What was your relationship to the victim? 
    <<jump ansRelationship3>>
@@ -19,7 +19,7 @@ H: “Pity, she seemed like a nice girl.”
 H: “Only boring work-related stuff. That’s all.”
 
 -> Next question
-<<jump Monster_3_Day_1>>
+<<jump Skogsroe_Day_1>>
 ===
 title: ansTime3
 position: -63,239
@@ -31,7 +31,7 @@ H: “I was miles away from the scene of the crime, at least.”
 
 -> Next
 
-<<jump Monster_3_Day_1>>
+<<jump Skogsroe_Day_1>>
 
 ===
 title: ansAnything3
@@ -44,5 +44,5 @@ H: “They spent a lot of time together.”
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 3">>
-<<jump Monster_3_Day_1>>
+<<jump Skogsroe_Day_1>>
 ===

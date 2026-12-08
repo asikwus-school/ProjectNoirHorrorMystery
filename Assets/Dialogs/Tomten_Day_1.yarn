@@ -1,4 +1,4 @@
-﻿title: Monster_2_Day_1
+﻿title: Tomten_Day_1
 ---
 -> What was your relationship to the victim? 
    <<jump ansRelationship2>>
@@ -19,7 +19,7 @@ T: “She had no appreciation for my work! But obviously I would never go that f
 T: “If... If that is what you are thinking…” 
 
 -> Next question
-<<jump Monster_2_Day_1>>
+<<jump Tomten_Day_1>>
 ===
 title: ansTime2
 position: -63,239
@@ -29,7 +29,7 @@ T: “They can confirm my presence! I promise!”
 
 -> Next
 
-<<jump Monster_2_Day_1>>
+<<jump Tomten_Day_1>>
 
 ===
 title: ansAnything2
@@ -43,5 +43,5 @@ T: “I do not. Maybe it’s worth looking into?”
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 2">>
-<<jump Monster_2_Day_1>>
+<<jump Tomten_Day_1>>
 ===
