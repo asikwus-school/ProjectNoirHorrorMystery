@@ -4,7 +4,6 @@ using UnityEngine;
 /// <summary>
 /// Room Selector implements a way of building a mechanism of switching environment in a scene with game objects representing "subscenes".
 /// These consists of a fullscreen background-image, children representing details in the subscene and a behavior-script for mechanisms in that specific subscene.
-/// Make sure the immediate children to the game object this script is placed on are the subscenes, otherwise undefined behavior may happen.
 /// </summary>
 public class RoomSelector : MonoBehaviour
 {
@@ -20,10 +19,5 @@ public class RoomSelector : MonoBehaviour
         {
             subscene.SetActive(false);
         }
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
     }
 }

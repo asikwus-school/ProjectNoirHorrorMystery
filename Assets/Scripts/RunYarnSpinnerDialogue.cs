@@ -13,7 +13,7 @@ public class RunYarnSpinnerDialogue : MonoBehaviour
 
     public void StartDialogue()
     {
-        RunDialogue();
+        _ = RunDialogue();
     }
     private async YarnTask RunDialogue()
     {
