@@ -1,4 +1,4 @@
-﻿title: Monster_1_Day_1
+﻿title: Naecken_Day_1
 position: -49,-54
 ---
 -> What was your relationship to the victim?  
@@ -24,7 +24,7 @@ N: “We used to chat a lot during our breaks. Mostly Gossip.”
 <<if $NMood > 3 >>
 <<endif>>
 -> Trust
-<<jump Monster_1_Day_1>>
+<<jump Naecken_Day_1>>
 
 ===
 
@@ -37,7 +37,7 @@ N: “I was alone, yes. But I did swing by the local luthier to get one of my st
 N: “I accidently broke one while playing.” 
 -> Next
 
-<<jump Monster_1_Day_1>>
+<<jump Naecken_Day_1>>
 
 ===
 title: ansAnything
@@ -51,5 +51,5 @@ N: “I do not. Maybe it’s worth looking into?”
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
-<<jump Monster_1_Day_1>>
+<<jump Naecken_Day_1>>
 ===

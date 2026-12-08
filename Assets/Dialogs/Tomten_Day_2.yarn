@@ -1,4 +1,4 @@
-title: Monster_2_Day_2
+title: Tomten_Day_2
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 2">>
 -> Ask about the mug
@@ -18,7 +18,7 @@ T: “So most likely Janes? But...”
 T: “I didn’t think Jane liked chocolate… She basically bullied me into drinking coffee like everyone else.” 
 
 -> Next question
-<<jump Monster_2_Day_2>>
+<<jump Tomten_Day_2>>
 ===
 title: ansGlove2
 position: -63,239
@@ -32,7 +32,7 @@ T: “Oh, right.”
 
 -> Next
 
-<<jump Monster_2_Day_2>>
+<<jump Tomten_Day_2>>
 
 ===
 title: ansCord2
@@ -44,5 +44,5 @@ T: “I think H tossed it in there a couple days ago when we were getting lunch 
 T: “Apparently Jane had asked for it.” 
 
 -> Next
-<<jump Monster_2_Day_2>>
+<<jump Tomten_Day_2>>
 ===
