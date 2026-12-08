@@ -8,6 +8,8 @@ position: -49,-54
    <<jump ansGlove>>
 -> Ask about cord 
    <<jump ansCord>>
+-> Back
+   <<stop>>
 ===
 
 title: ansMug

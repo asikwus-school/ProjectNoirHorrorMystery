@@ -7,6 +7,8 @@
    <<jump ansGlove3>>
 -> Ask about the cord
    <<jump ansCord3>>
+-> Back
+   <<stop>>
 ===
 
 title: ansMug3

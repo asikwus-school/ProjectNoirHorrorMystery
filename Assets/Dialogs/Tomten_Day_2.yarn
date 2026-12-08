@@ -7,6 +7,8 @@ title: Tomten_Day_2
    <<jump ansGlove2>>
 -> AAsk about the cord
    <<jump ansCord2>>
+-> Back
+   <<stop>>
 ===
 
 title: ansMug2
