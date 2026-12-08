@@ -20,4 +20,10 @@ public partial class YarnVariables : Yarn.Unity.InMemoryVariableStorage, Yarn.Un
         set => this.SetValue<float>("$HMood", value);
     }
 
+    // Accessor for Number $MoodLimit
+    public float MoodLimit {
+        get => this.GetValueOrDefault<float>("$MoodLimit");
+        set => this.SetValue<float>("$MoodLimit", value);
+    }
+
 }

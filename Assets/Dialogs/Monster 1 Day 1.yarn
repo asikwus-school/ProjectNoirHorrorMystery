@@ -17,7 +17,7 @@ position: -417,119
 N: “Jane? We were pretty close.” 
 N: “For colleagues, I mean. Not that close.”
 N: “We used to chat a lot during our breaks. Mostly Gossip.” 
-<<if $NMood < 5>>
+<<if $NMood < $MoodLimit>>
 <<set $NMood += 1>>
 <<endif>>
 

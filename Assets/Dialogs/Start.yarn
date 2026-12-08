@@ -3,4 +3,5 @@
 <<declare $NMood = 0>>
 <<declare $TMood = 0>>
 <<declare $HMood = 0>>
+<<declare $MoodLimit = 5>>
 ===

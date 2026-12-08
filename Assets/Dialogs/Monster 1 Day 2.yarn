@@ -15,7 +15,7 @@ position: -356,64
 ---
 N: “A mug? Probably Janes?” 
 N: “Sorry. I don’t know what else to say about this…” 
-<<if $NMood < 5>>
+<<if $NMood < $MoodLimit>>
    <<set $NMood += 1>>
 <<endif>>
 

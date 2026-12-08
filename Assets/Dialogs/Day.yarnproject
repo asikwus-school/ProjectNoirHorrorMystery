@@ -16,5 +16,9 @@
   ],
   "compilerOptions": {
     "diagnosticsSeverity": {}
-  }
+  },
+  "projectName": "Dialog System",
+  "authorName": [
+    "Erik_Hansson;Isak_Wuest;Jennie_Broberg"
+  ]
 }
