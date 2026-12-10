@@ -6,6 +6,9 @@ using UnityEngine.Events;
 public class MonsterNight : MonoBehaviour
 {
     public SpriteMask flashlight;
+    [SerializeField] SpriteRenderer spriteRenderer;
+    
+    
 
     public void OnTriggerEnter(Collider other)
     {
@@ -20,6 +23,14 @@ public class MonsterNight : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (flashlight.enabled == false)
+        {
+            spriteRenderer.enabled = true;
+        }
+        else
+        {
+            spriteRenderer.enabled = false;
+        }
         
     }
 
