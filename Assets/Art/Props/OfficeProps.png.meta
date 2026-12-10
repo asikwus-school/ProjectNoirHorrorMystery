@@ -121,10 +121,10 @@ TextureImporter:
       name: OfficeProps_0
       rect:
         serializedVersion: 2
-        x: 61
-        y: 337
-        width: 232
-        height: 739
+        x: 64
+        y: 325
+        width: 245
+        height: 751
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,10 +143,10 @@ TextureImporter:
       name: OfficeProps_1
       rect:
         serializedVersion: 2
-        x: 324
-        y: 434
-        width: 262
-        height: 519
+        x: 327
+        y: 429
+        width: 255
+        height: 525
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,10 +165,10 @@ TextureImporter:
       name: OfficeProps_2
       rect:
         serializedVersion: 2
-        x: 896
-        y: 682
-        width: 515
-        height: 371
+        x: 902
+        y: 692
+        width: 508
+        height: 361
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,10 +187,10 @@ TextureImporter:
       name: OfficeProps_3
       rect:
         serializedVersion: 2
-        x: 1474
-        y: 129
-        width: 430
-        height: 911
+        x: 1469
+        y: 136
+        width: 424
+        height: 902
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -209,10 +209,10 @@ TextureImporter:
       name: OfficeProps_4
       rect:
         serializedVersion: 2
-        x: 579
-        y: 21
-        width: 211
-        height: 346
+        x: 580
+        y: 22
+        width: 204
+        height: 351
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -231,10 +231,10 @@ TextureImporter:
       name: OfficeProps_5
       rect:
         serializedVersion: 2
-        x: 896
-        y: 343
-        width: 541
-        height: 287
+        x: 904
+        y: 347
+        width: 528
+        height: 283
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -253,10 +253,10 @@ TextureImporter:
       name: OfficeProps_6
       rect:
         serializedVersion: 2
-        x: 1050
-        y: 0
-        width: 247
-        height: 340
+        x: 1075
+        y: 2
+        width: 233
+        height: 334
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -275,7 +275,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 779d8b5185e11c841bd7bf2244f416a5
+    spriteID: aa6c6bd8c05c2794a8556d01c62f6b9b
     internalID: 0
     vertices: []
     indices: 
