@@ -2,10 +2,10 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// Room Selector implements a way of building a mechanism of switching environment in a scene with game objects representing "subscenes".
+/// Subscene Manager implements a way of building a mechanism of switching environment in a scene with game objects representing "subscenes".
 /// These consists of a fullscreen background-image, children representing details in the subscene and a behavior-script for mechanisms in that specific subscene.
 /// </summary>
-public class RoomSelector : MonoBehaviour
+public class SubsceneManager : MonoBehaviour
 {
     /// <summary>
     /// List with references to the subscenes.

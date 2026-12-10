@@ -6,7 +6,7 @@ using UnityEngine.Events;
 using UnityEngine.Serialization;
 using Yarn.Unity;
 
-public class InterrogationDoneCheck : MonoBehaviour
+public class InterrogationManager : MonoBehaviour
 {
     // [SerializeField] private DialogueRunner dialogueRunner;
     [SerializeField] private List<InterrogationCheck> interrogationChecks;
