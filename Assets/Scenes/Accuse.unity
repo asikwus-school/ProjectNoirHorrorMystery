@@ -507,7 +507,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 7111235286126415405, guid: f00af89d39d2e134c9e1e0fb8b705b8d, type: 3}
       propertyPath: m_Name
-      value: Scene Loader
+      value: SceneLoader
       objectReference: {fileID: 0}
     - target: {fileID: 8083274981658885753, guid: f00af89d39d2e134c9e1e0fb8b705b8d, type: 3}
       propertyPath: m_LocalPosition.x
