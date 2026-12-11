@@ -3,6 +3,10 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 
+/// <summary>
+/// Mechanism for changing scene in scene. It also supports transition animation, just assign an Animator to the script-component!
+/// Based on this source: https://www.youtube.com/watch?v=CE9VOZivb3I&t=888s
+/// </summary>
 public class SceneLoader : MonoBehaviour
 {
     public Animator transition;
