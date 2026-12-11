@@ -10,7 +10,7 @@ public class SubsceneManager : MonoBehaviour
     /// <summary>
     /// List with references to the subscenes.
     /// </summary>
-    [SerializeField] private List<GameObject> subscenes = new List<GameObject>();
+    [SerializeField] private List<GameObject> subscenes = new();
 
     public void SwitchSubscene(string subsceneName)
     {
