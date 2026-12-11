@@ -44,5 +44,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58fa4a54c02361c449d1af0798d85b2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSystemManager
-  currentDayNightCycle: 0
+  currentDayNightCycle: 1
   dayNightCycles: 5
