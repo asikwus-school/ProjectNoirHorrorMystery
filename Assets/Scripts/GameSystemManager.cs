@@ -12,17 +12,17 @@ public class GameSystemManager : MonoBehaviour
     /// Singleton property
     /// </summary>
     public static GameSystemManager Instance { get; private set; }
-    
+
     /// <summary>
     /// How many day-night cycles the game will have.
     /// </summary>
     private const uint dayNightCycles = 2;
 
     // System variables
-    
+
     [FormerlySerializedAs("dayNightCycle")]
     [Tooltip("Which day-night cycle the game will start in. The first day is omitted.")]
-    [Range(1,dayNightCycles)]
+    [Range(1, dayNightCycles)]
     public uint currentDayNightCycle;
 
     public void Awake()
@@ -30,7 +30,8 @@ public class GameSystemManager : MonoBehaviour
         // Singleton pattern (since there should be only one of these GameObjects with this behavior around)
         if (Instance != null && Instance != this)
         {
-            Debug.Log("Found another game system manager object! The other instance present in this scene will be destroyed.");
+            Debug.Log(
+                "Found another game system manager object! The other instance present in this scene will be destroyed.");
             Destroy(gameObject);
             return;
         }
@@ -43,9 +44,12 @@ public class GameSystemManager : MonoBehaviour
 
     public void NextDayNightCycle()
     {
+        currentDayNightCycle++;
         // Current day-night cycle can't be larger than the amount of day-night cycles.
-        if (currentDayNightCycle <= dayNightCycles)
-            currentDayNightCycle++;
+        if (currentDayNightCycle > dayNightCycles)
+        {
+            currentDayNightCycle = dayNightCycles;
+        }
     }
 
     public void ResetDayNightCycle()
