@@ -3,15 +3,16 @@ using UnityEngine;
 using UnityEngine.Serialization;
 
 /// <summary>
-/// Holds game wide variables that can be accessed in multiple scenes.
-/// Note that the GameObject with this component attached will be treated as one, and will be destroyed by the singleton pattern.
+/// Tracks the day-night cycles of the game.
+/// Note that the GameObject with this component attached will be treated as one,
+/// and will be destroyed by the singleton pattern if there already is a GameObject with this component in the scene.
 /// </summary>
-public class GameSystemManager : MonoBehaviour
+public class DayNightCycleManager : MonoBehaviour
 {
     /// <summary>
     /// Singleton property
     /// </summary>
-    public static GameSystemManager Instance { get; private set; }
+    public static DayNightCycleManager Instance { get; private set; }
 
     /// <summary>
     /// How many day-night cycles the game will have.

@@ -443,7 +443,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1965565276644003865, guid: d45876d55450ef6459219f35c50a6db2, type: 3}
       propertyPath: m_Name
-      value: GameSystemManager
+      value: DayNightCycleManager
       objectReference: {fileID: 0}
     - target: {fileID: 7116954490315443457, guid: d45876d55450ef6459219f35c50a6db2, type: 3}
       propertyPath: m_LocalPosition.x
