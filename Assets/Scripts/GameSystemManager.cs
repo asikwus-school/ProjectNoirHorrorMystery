@@ -8,28 +8,22 @@ using UnityEngine.Serialization;
 /// </summary>
 public class GameSystemManager : MonoBehaviour
 {
-    // Singleton property
+    /// <summary>
+    /// Singleton property
+    /// </summary>
     public static GameSystemManager Instance { get; private set; }
+    
+    /// <summary>
+    /// How many day-night cycles the game will have.
+    /// </summary>
+    private const uint dayNightCycles = 2;
 
     // System variables
+    
     [FormerlySerializedAs("dayNightCycle")]
     [Tooltip("Which day-night cycle the game will start in. The first day is omitted.")]
-    [Range(1,10)]
+    [Range(1,dayNightCycles)]
     public uint currentDayNightCycle;
-
-    [FormerlySerializedAs("lastCycle")]
-    [Tooltip(
-        "How many in-game day-night cycles there are. It also marks which one will be the last cycle where you have to accuse a monster.")]
-    [Range(1,10)]
-    public uint dayNightCycles;
-
-#if UNITY_EDITOR
-    private void OnValidate()
-    {
-        // Current day-night cycle can't be larger than the amount of day-night cycles.
-        currentDayNightCycle = Math.Clamp(currentDayNightCycle, 1, dayNightCycles);
-    }
-#endif
 
     public void Awake()
     {
@@ -52,5 +46,10 @@ public class GameSystemManager : MonoBehaviour
         // Current day-night cycle can't be larger than the amount of day-night cycles.
         if (currentDayNightCycle <= dayNightCycles)
             currentDayNightCycle++;
+    }
+
+    public void ResetDayNightCycle()
+    {
+        currentDayNightCycle = 1;
     }
 }
