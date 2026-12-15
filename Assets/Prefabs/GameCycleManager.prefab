@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 7116954490315443457}
   - component: {fileID: 8503603386541469048}
   m_Layer: 0
-  m_Name: DayNightCycleManager
-  m_TagString: Untagged
+  m_Name: GameCycleManager
+  m_TagString: GameCycleManager
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44,5 +44,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58fa4a54c02361c449d1af0798d85b2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSystemManager
-  currentDayNightCycle: 1
-  dayNightCycles: 5
+  currentGameCycle: 1

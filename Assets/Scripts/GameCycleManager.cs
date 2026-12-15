@@ -3,28 +3,31 @@ using UnityEngine;
 using UnityEngine.Serialization;
 
 /// <summary>
-/// Tracks the day-night cycles of the game.
+/// Tracks the cycles of the core game.
 /// Note that the GameObject with this component attached will be treated as one,
 /// and will be destroyed by the singleton pattern if there already is a GameObject with this component in the scene.
+/// Requires the tag "DayNightCycleManager" to be declared in order to be identified by scripts that access it.
 /// </summary>
-public class DayNightCycleManager : MonoBehaviour
+public class GameCycleManager : MonoBehaviour
 {
     /// <summary>
     /// Singleton property
     /// </summary>
-    public static DayNightCycleManager Instance { get; private set; }
+    public static GameCycleManager Instance { get; private set; }
 
     /// <summary>
     /// How many day-night cycles the game will have.
     /// </summary>
-    private const uint dayNightCycles = 2;
+    public const uint GameCycles = 3;
 
     // System variables
 
+    [FormerlySerializedAs("currentDayNightCycle")]
     [FormerlySerializedAs("dayNightCycle")]
-    [Tooltip("Which day-night cycle the game will start in. The first day is omitted.")]
-    [Range(1, dayNightCycles)]
-    public uint currentDayNightCycle;
+    [Tooltip("Which cycle the game will start in.")]
+    [Range(1, GameCycles)]
+    [SerializeField]
+    private uint currentGameCycle;
 
     public void Awake()
     {
@@ -38,23 +41,26 @@ public class DayNightCycleManager : MonoBehaviour
         }
 
         Instance = this;
+        tag = "GameCycleManager";
 
         // Hold the object the component is attached to alive across scenes
         DontDestroyOnLoad(gameObject);
     }
 
-    public void NextDayNightCycle()
+    public void NextGameCycle()
     {
-        currentDayNightCycle++;
-        // Current day-night cycle can't be larger than the amount of day-night cycles.
-        if (currentDayNightCycle > dayNightCycles)
+        currentGameCycle++;
+        // Current game cycle can't be larger than the amount of game cycles.
+        if (currentGameCycle > GameCycles)
         {
-            currentDayNightCycle = dayNightCycles;
+            currentGameCycle = GameCycles;
         }
     }
 
-    public void ResetDayNightCycle()
+    public void ResetGameCycle()
     {
-        currentDayNightCycle = 1;
+        currentGameCycle = 1;
     }
+
+    public uint CurrentGameCycle => currentGameCycle;
 }

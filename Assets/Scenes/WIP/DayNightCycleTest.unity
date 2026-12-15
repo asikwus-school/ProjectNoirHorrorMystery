@@ -306,7 +306,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 981177994}
         m_TargetAssemblyTypeName: GameSystemManager, Assembly-CSharp
-        m_MethodName: NextDayNightCycle
+        m_MethodName: NextGameCycle
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
