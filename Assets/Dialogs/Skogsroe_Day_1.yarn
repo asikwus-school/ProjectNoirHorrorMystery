@@ -1,33 +1,32 @@
 ﻿title: Skogsroe_Day_1
 ---
--> What was your relationship to the victim? 
-   <<jump ansRelationship3>>
--> Where were you at the time of the crime? 
-   <<jump ansTime3>>
--> Anything else you can tell me about the incident?  
+-> What are you most know for?  
+   <<jump ansKnown3>>
+-> What is your coolest ability?
+   <<jump ansAbility3>>
+-> Anything you miss from your old life?  
    <<jump ansAnything3>>
 -> Back
    <<stop>>
 ===
 
-title: ansRelationship3
+title: ansKnown3
 position: -417,119
 ---
-H: “We only spoke once. Nothing more.” 
-H: “Pity, she seemed like a nice girl.” 
--> What did you talk about
-H: “Only boring work-related stuff. That’s all.”
+Hilda: “Huh?” 
+Hilda: “Don't you know?” 
+Hilda: “I rule the forest.”
+Hilda: “And nobody can resist my charms.”
 
 -> Next question
 <<jump Skogsroe_Day_1>>
 ===
-title: ansTime3
+title: ansAbility3
 position: -63,239
 ---
-H:“I was off that day, so I spent it in the forest.” 
--> The forest?
-H: “Yeah…old habit. But I can assure you…”
-H: “I was miles away from the scene of the crime, at least.”
+Hilda: “Shapeshifting, my mesmerizing charm, mimicry...” 
+Hilda: “Comanding wildlife, manipulationg the forest...”
+Hilda: “There's a few.”
 
 -> Next
 
@@ -38,9 +37,8 @@ title: ansAnything3
 position: 316,128
 ---
 
-H: “Hm?” 
-H: “Not really. Might be a good idea to check in with N.”
-H: “They spent a lot of time together.”
+Hilda: “Men fearing me.” 
+Hilda: “It's just not the same anymore...”
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 3">>
