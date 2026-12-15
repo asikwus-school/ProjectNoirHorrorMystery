@@ -1,31 +1,30 @@
 ﻿title: Tomten_Day_1
 ---
--> What was your relationship to the victim? 
-   <<jump ansRelationship2>>
--> Where were you at the time of the crime? 
-   <<jump ansTime2>>
--> Anything else you can tell me about the incident?  
+-> What are you most know for?  
+   <<jump ansKnown2>>
+-> What is your coolest ability?
+   <<jump ansAbility2>>
+-> Anything you miss from your old life?  
    <<jump ansAnything2>>
 -> Back
    <<stop>>
 ===
 
-title: ansRelationship2
+title: ansKnown2
 position: -417,119
 ---
-T: “Well…” 
-T: “To be honest, we didn’t really get along most of the time.” 
-T: “She had no appreciation for my work! But obviously I would never go that far!” 
-T: “If... If that is what you are thinking…” 
+Tuva: “Being the farm guardian, of course!” 
+Tuva: “I'm a protector of livestock and other animals.” 
 
 -> Next question
 <<jump Tomten_Day_1>>
 ===
-title: ansTime2
+title: ansAbility2
 position: -63,239
 ---
-T: “I was doing some last-minute paperwork with two other collogues.” 
-T: “They can confirm my presence! I promise!” 
+Tuva: “I think my strenght!.” 
+Tuva: “I'm a lot stronger and faster than I look.” 
+Tuva: “Oh! I can also turn invisible.” 
 
 -> Next
 
@@ -36,10 +35,10 @@ title: ansAnything2
 position: 316,128
 ---
 
-T: “I think T might be involved somehow.” 
-T: “She and Jane had gotten into an argument a couple days earlier…” 
--> Do you know about what?
-T: “I do not. Maybe it’s worth looking into?” 
+Tuva: “Hmm...” 
+Tuva: “Yeah? I think so.” 
+Tuva: “I do miss hanging out with animals all the time.” 
+Tuva: “I also miss being spoiled with porridge every year!” 
 
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 2">>

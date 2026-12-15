@@ -1,22 +1,22 @@
 ﻿title: Naecken_Day_1
 position: -32,-103
 ---
--> What was your relationship to the victim?  
-   <<jump ansRelation>>
--> Where were you at the time of the crime?
-   <<jump ansTime>>
--> Anything else you can tell me about the incident?  
+-> What are you most know for?  
+   <<jump ansKnown>>
+-> What is your coolest ability?
+   <<jump ansAbility>>
+-> Anything you miss from your old life?  
    <<jump ansAnything>>
 -> Back
    <<stop>>
 ===
 
-title: ansRelation
+title: ansKnown
 position: -418,107
 ---
-N: “Jane? We were pretty close.” 
-N: “For colleagues, I mean. Not that close.”
-N: “We used to chat a lot during our breaks. Mostly Gossip.” 
+Nicolas: “Oh. Uh.” 
+Nicolas: “For playing violin, I guess?”
+Nicolas: “I used to play it it to lure humans into the water...” 
 <<if $NMood < $MoodLimit>>
 <<set $NMood += 1>>
 <<endif>>
@@ -28,13 +28,12 @@ N: “We used to chat a lot during our breaks. Mostly Gossip.”
 
 ===
 
-title: ansTime
+title: ansAbility
 position: -63,239
 ---
-N: “I believe I was practicing playing the violin at that time.”
--> By yourself?
-N: “I was alone, yes. But I did swing by the local luthier to get one of my strings changed.” 
-N: “I accidently broke one while playing.” 
+Nicolas: “Well, I'm able to enchant people with my music.”
+Nicolas: “I can also shapeshift.” 
+Nicolas: “Most people think that's cool?” 
 -> Next
 
 <<jump Naecken_Day_1>>
@@ -44,11 +43,8 @@ title: ansAnything
 position: 316,128
 ---
 
-N: “I think T might be involved somehow.” 
-N: “She and Jane had gotten into an argument a couple days earlier…”
--> Do you know about what? 
-N: “I do not. Maybe it’s worth looking into?”
-
+Nicolas: “Not really...” 
+Nicolas: “It was pretty lonely.”
 -> Next
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 <<jump Naecken_Day_1>>
