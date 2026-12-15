@@ -6,6 +6,7 @@ TagManager:
   tags:
   - GlobalStats
   - Monster
+  - Item
   layers:
   - Default
   - TransparentFX

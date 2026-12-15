@@ -2,11 +2,14 @@ using System;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.InputSystem;
 
 public class MonsterNight : MonoBehaviour
 {
     public SpriteMask flashlight;
     [SerializeField] SpriteRenderer spriteRenderer;
+    [SerializeField] int _items = 0;
+    
     
     
 
@@ -34,6 +37,11 @@ public class MonsterNight : MonoBehaviour
         
     }
 
+
+ 
+    
+
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Monster"))
@@ -41,6 +49,10 @@ public class MonsterNight : MonoBehaviour
             flashlight.enabled = false;
             Debug.Log("Working");
         }
+        else if (other.CompareTag("Item"))
+        {
+            _items++;
+        }
     }
-    
+
 }
