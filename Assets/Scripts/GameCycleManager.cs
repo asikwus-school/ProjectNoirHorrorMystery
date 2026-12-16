@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.Serialization;
+using Yarn.Unity;
 
 /// <summary>
 /// Tracks the cycles of the core game.
@@ -10,6 +11,11 @@ using UnityEngine.Serialization;
 /// </summary>
 public class GameCycleManager : MonoBehaviour
 {
+    /// <summary>
+    /// Event invoked when currentGameCycle changes
+    /// </summary>
+    public event Action<uint> OnGameCycleChanged; 
+    
     /// <summary>
     /// Singleton property
     /// </summary>
@@ -29,13 +35,20 @@ public class GameCycleManager : MonoBehaviour
     [SerializeField]
     private uint currentGameCycle;
 
-    public void Awake()
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        OnGameCycleChanged?.Invoke(currentGameCycle);
+    }
+#endif
+
+    private void Awake()
     {
         // Singleton pattern (since there should be only one of these GameObjects with this behavior around)
         if (Instance != null && Instance != this)
         {
             Debug.Log(
-                "Found another game system manager object! The other instance present in this scene will be destroyed.");
+                "Found another GameCycleManager object! The other instance present in this scene will be destroyed.");
             Destroy(gameObject);
             return;
         }
@@ -47,6 +60,11 @@ public class GameCycleManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
+    private void OnDestroy()
+    {
+        OnGameCycleChanged = null;
+    }
+
     public void NextGameCycle()
     {
         currentGameCycle++;
@@ -55,11 +73,13 @@ public class GameCycleManager : MonoBehaviour
         {
             currentGameCycle = GameCycles;
         }
+        OnGameCycleChanged?.Invoke(currentGameCycle);
     }
 
     public void ResetGameCycle()
     {
         currentGameCycle = 1;
+        OnGameCycleChanged?.Invoke(currentGameCycle);
     }
 
     public uint CurrentGameCycle => currentGameCycle;
