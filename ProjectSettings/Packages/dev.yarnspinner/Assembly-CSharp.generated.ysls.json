@@ -1,7 +1,9 @@
 {
 "version":3,
 "commands":[
-{"yarnName":"mark_interrogation_done","definitionName":"global::InterrogationManager.MarkInterrogationDone","fileName":"ProjectNoirHorrorMystery\\Assets\\Scripts\\InterrogationManager.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":15,"character":16},"end":{"line":15,"character":37}},"parameters":[{"name":"target","type":"instance","subtype":"InterrogationManager","isParamsArray":false},{"name":"interrogationName","isParamsArray":false,"type":"string"}]}
+{"yarnName":"mark_interrogation_done","definitionName":"global::InterrogationManager.MarkInterrogationDone","fileName":"ProjectNoirHorrorMystery\\Assets\\Scripts\\InterrogationManager.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":15,"character":16},"end":{"line":15,"character":37}},"parameters":[{"name":"target","type":"instance","subtype":"InterrogationManager","isParamsArray":false},{"name":"interrogationName","isParamsArray":false,"type":"string"}]},
+{"yarnName":"SoundRightAnswer","definitionName":"global::AudioDialogue.RightAnswer","fileName":"ProjectNoirHorrorMystery\\Assets\\Scripts\\AudioDialogue.cs","language":"csharp","async":false,"containsErrors":false,"errorCodes":["YS1001"],"location":{"start":{"line":26,"character":17},"end":{"line":26,"character":28}},"parameters":[{"name":"target","type":"instance","subtype":"AudioDialogue","isParamsArray":false}]},
+{"yarnName":"SoundWrongAnswer","definitionName":"global::AudioDialogue.WrongAnswer","fileName":"ProjectNoirHorrorMystery\\Assets\\Scripts\\AudioDialogue.cs","language":"csharp","async":false,"containsErrors":false,"errorCodes":["YS1001"],"location":{"start":{"line":21,"character":17},"end":{"line":21,"character":28}},"parameters":[{"name":"target","type":"instance","subtype":"AudioDialogue","isParamsArray":false}]}
 ],
 "functions":[
 
