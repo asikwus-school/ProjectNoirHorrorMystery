@@ -6,28 +6,19 @@ using UnityEngine.Events;
 using UnityEngine.Serialization;
 using Yarn.Unity;
 
+[RequireComponent(typeof(ListOfConditions))]
 public class InterrogationManager : MonoBehaviour
 {
-    // [SerializeField] private DialogueRunner dialogueRunner;
-    [SerializeField] private List<InterrogationCheck> interrogationChecks;
-    public UnityEvent onAllDone;
+    private ListOfConditions loc;
+
+    private void Start()
+    {
+        loc = GetComponent<ListOfConditions>();
+    }
 
     [YarnCommand("mark_interrogation_done")]
     public void MarkInterrogationDone(string interrogationName)
     {
-        foreach (var interrogationCheck in interrogationChecks)
-        {
-            if (interrogationCheck.name == interrogationName)
-                interrogationCheck.done = true;
-        }
-        if (interrogationChecks.TrueForAll(check => check.done))
-            onAllDone?.Invoke();
+        loc.AchieveCondition(interrogationName);
     }
-}
-
-[Serializable]
-public class InterrogationCheck
-{
-    public string name;
-    public bool done;
 }
