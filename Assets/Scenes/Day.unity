@@ -1030,7 +1030,7 @@ GameObject:
   - component: {fileID: 664970701}
   - component: {fileID: 664970700}
   m_Layer: 0
-  m_Name: Monster 2 Dialogue
+  m_Name: Tomten Dialogue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1092,7 +1092,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  node: Tomten_Day_1
+  node: Tomten
 --- !u!4 &664970701
 Transform:
   m_ObjectHideFlags: 0
@@ -1644,7 +1644,7 @@ GameObject:
   - component: {fileID: 896608168}
   - component: {fileID: 896608167}
   m_Layer: 5
-  m_Name: Go to night Button
+  m_Name: EndDayButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1714,9 +1714,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4432483253278798146}
-        m_TargetAssemblyTypeName: SceneLoader, Assembly-CSharp
-        m_MethodName: LoadNextScene
+      - m_Target: {fileID: 4432483253278798147}
+        m_TargetAssemblyTypeName: DaySceneProgression, Assembly-CSharp
+        m_MethodName: NextScene
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4484,7 +4484,7 @@ GameObject:
   - component: {fileID: 1539182353}
   - component: {fileID: 1539182352}
   m_Layer: 0
-  m_Name: Monster 3 Dialogue
+  m_Name: Skogsroe Dialogue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4546,7 +4546,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  node: Skogsroe_Day_1
+  node: Skogroe
 --- !u!4 &1539182353
 Transform:
   m_ObjectHideFlags: 0
@@ -4745,7 +4745,7 @@ GameObject:
   - component: {fileID: 1665653330}
   - component: {fileID: 1665653329}
   m_Layer: 0
-  m_Name: Monster 1 Dialogue
+  m_Name: Naecken Dialogue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4807,7 +4807,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  node: Naecken_Day_1
+  node: Naecken
 --- !u!4 &1665653330
 Transform:
   m_ObjectHideFlags: 0
@@ -5108,7 +5108,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Go to night
+  m_text: End day
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -6400,18 +6400,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 7374881737022448915, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
-      propertyPath: nightSceneName
-      value: Night
-      objectReference: {fileID: 0}
-    - target: {fileID: 7374881737022448915, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
-      propertyPath: accuseSceneName
-      value: Accuse
-      objectReference: {fileID: 0}
-    - target: {fileID: 8265681830139303323, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
-      propertyPath: m_Name
-      value: DaySceneLoader
-      objectReference: {fileID: 0}
     - target: {fileID: 6928850426805036495, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -6460,22 +6448,26 @@ PrefabInstance:
       propertyPath: accuseSceneName
       value: Accuse
       objectReference: {fileID: 0}
+    - target: {fileID: 8265681830139303323, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
+      propertyPath: m_Name
+      value: DaySceneLoader
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
---- !u!114 &4432483253278798146 stripped
+--- !u!114 &4432483253278798147 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1703420311881564859, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
+  m_CorrespondingSourceObject: {fileID: 7374881737022448915, guid: 48d6fe934edd49a42a1640d0672b2669, type: 3}
   m_PrefabInstance: {fileID: 4432483253278798145}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a8dc45c279a6fc5428c5ab4a08a0e85e, type: 3}
+  m_Script: {fileID: 11500000, guid: a22fea7d084bfe84494394d257680e87, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+  m_EditorClassIdentifier: Assembly-CSharp::DaySceneProgression
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

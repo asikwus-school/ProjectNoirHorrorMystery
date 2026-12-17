@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Day1.unity
+    path: Assets/Scenes/Day.unity
     guid: 83acb2d46b5f36845b7fa889da918f99
   - enabled: 1
     path: Assets/Scenes/Night.unity

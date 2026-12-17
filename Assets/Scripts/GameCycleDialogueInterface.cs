@@ -28,15 +28,16 @@ public class GameCycleDialogueInterface : MonoBehaviour
             return;
         }
 
-        gcm.OnGameCycleChanged += OnGameCycleChange;
+        gcm.GameCycleChanged += GameCycleChange;
+        GameCycleChange(gcm.CurrentGameCycle);
     }
 
     private void OnDestroy()
     {
-        gcm.OnGameCycleChanged -= OnGameCycleChange;
+        gcm.GameCycleChanged -= GameCycleChange;
     }
 
-    void OnGameCycleChange(uint currentGameCycle)
+    void GameCycleChange(uint currentGameCycle)
     {
         dr.VariableStorage.SetValue("$currentGameCycle", currentGameCycle);
     }

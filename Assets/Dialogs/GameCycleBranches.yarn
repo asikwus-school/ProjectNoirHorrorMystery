@@ -1,0 +1,24 @@
+﻿title: Naecken
+---
+<<if $currentGameCycle == 1>>
+    <<jump Naecken_Day_1>>
+    <<elseif $currentGameCycle == 2>>
+    <<jump Naecken_Day_2>>
+<<endif>>
+===
+title: Tomten
+---
+<<if $currentGameCycle == 1>>
+    <<jump Tomten_Day_1>>
+    <<elseif $currentGameCycle == 2>>
+    <<jump Tomten_Day_2>>
+<<endif>>
+===
+title: Skogroe
+---
+<<if $currentGameCycle == 1>>
+    <<jump Skogsroe_Day_1>>
+    <<elseif $currentGameCycle == 2>>
+    <<jump Skogsroe_Day_2>>
+<<endif>>
+===

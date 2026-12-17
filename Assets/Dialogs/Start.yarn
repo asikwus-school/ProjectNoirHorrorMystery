@@ -4,4 +4,5 @@
 <<declare $TMood = 0>>
 <<declare $HMood = 0>>
 <<declare $MoodLimit = 5>>
+<<declare $currentGameCycle = 0>>
 ===

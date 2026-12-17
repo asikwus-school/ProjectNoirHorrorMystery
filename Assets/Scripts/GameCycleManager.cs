@@ -14,7 +14,7 @@ public class GameCycleManager : MonoBehaviour
     /// <summary>
     /// Event invoked when currentGameCycle changes
     /// </summary>
-    public event Action<uint> OnGameCycleChanged; 
+    public event Action<uint> GameCycleChanged;
     
     /// <summary>
     /// Singleton property
@@ -38,7 +38,7 @@ public class GameCycleManager : MonoBehaviour
 #if UNITY_EDITOR
     private void OnValidate()
     {
-        OnGameCycleChanged?.Invoke(currentGameCycle);
+        GameCycleChanged?.Invoke(currentGameCycle);
     }
 #endif
 
@@ -62,7 +62,7 @@ public class GameCycleManager : MonoBehaviour
 
     private void OnDestroy()
     {
-        OnGameCycleChanged = null;
+        GameCycleChanged = null;
     }
 
     public void NextGameCycle()
@@ -73,13 +73,13 @@ public class GameCycleManager : MonoBehaviour
         {
             currentGameCycle = GameCycles;
         }
-        OnGameCycleChanged?.Invoke(currentGameCycle);
+        GameCycleChanged?.Invoke(currentGameCycle);
     }
 
     public void ResetGameCycle()
     {
         currentGameCycle = 1;
-        OnGameCycleChanged?.Invoke(currentGameCycle);
+        GameCycleChanged?.Invoke(currentGameCycle);
     }
 
     public uint CurrentGameCycle => currentGameCycle;
