@@ -14,7 +14,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Night.unity
     guid: 5e6f499936f4f794bb871fe12e8e7d64
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Day2.unity
     guid: 2da5f0b452e50204381ab54f776aec89
   - enabled: 1
