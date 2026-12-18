@@ -1,5 +1,5 @@
 ﻿title: Skogsroe_Day_3
-position: ???
+position: -128,-214
 ---
 -> What do you think about your colleagues and boss?
    <<jump ansThink3>>
@@ -12,7 +12,7 @@ position: ???
 ===
 
 title: ansThink3
-position: 
+position: -36,71
 ---
 
 Hilda: “Depends” 
@@ -26,7 +26,7 @@ Hilda: “He kinda pisses me off sometimes...”
 
 ===
 title: ansMonday3
-position: 
+position: -379,61
 ---
 
 Hilda: “I went home early.”
@@ -37,7 +37,7 @@ Hilda: “Why do you ask?”
 
 ===
 title: ansStruggle3
-position:
+position: 337,54
 ---
 
 Hilda: “Sometimes I feel like I'll never really find a place for me here.” 

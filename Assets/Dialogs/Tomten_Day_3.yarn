@@ -1,5 +1,5 @@
 ﻿title: Tomten_Day_3
-position: ???
+position: -9,-182
 ---
 -> What do you think about your colleagues and boss?
    <<jump ansThink2>>
@@ -12,7 +12,7 @@ position: ???
 ===
 
 title: ansThink2
-position: 
+position: 43,166
 ---
 
 Tuva: “We get along great!” 
@@ -25,7 +25,7 @@ Tuva: “The boss is doing his best to help me settle in here.”
 ===
 
 title: ansMonday2
-position: 
+position: 400,31
 ---
 
 Tuva: “Oh?” 
@@ -37,7 +37,7 @@ Tuva: “I think I stayed late to catch up on some work.”
 
 ===
 title: ansStruggle2
-position:
+position: -327,15
 ---
 
 Tuva: “I feel like my temper still can get the best of me sometimes...” 
