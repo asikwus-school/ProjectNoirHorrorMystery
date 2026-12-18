@@ -1590,11 +1590,11 @@ RectTransform:
   - {fileID: 1770779187}
   - {fileID: 916786262}
   - {fileID: 2127287587}
-  m_Father: {fileID: 1177012840}
+  m_Father: {fileID: 1323049988}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.00012207031}
+  m_AnchoredPosition: {x: 10.685303, y: -0.91693115}
   m_SizeDelta: {x: 832, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &463308731
@@ -5169,10 +5169,7 @@ RectTransform:
   m_Children:
   - {fileID: 1831642950}
   - {fileID: 1223057832}
-  - {fileID: 1268463367}
-  - {fileID: 463308730}
-  - {fileID: 1337561720}
-  - {fileID: 1204739390}
+  - {fileID: 1323049988}
   - {fileID: 1105763369}
   - {fileID: 957399545}
   - {fileID: 1326510760}
@@ -5217,11 +5214,11 @@ RectTransform:
   - {fileID: 143684467}
   - {fileID: 1125110168}
   - {fileID: 915197196}
-  m_Father: {fileID: 1177012840}
+  m_Father: {fileID: 1323049988}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.00012207031}
+  m_AnchoredPosition: {x: 10.685303, y: -0.91693115}
   m_SizeDelta: {x: 832, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1204739391
@@ -5754,7 +5751,7 @@ GameObject:
   - component: {fileID: 1268463369}
   - component: {fileID: 1268463368}
   m_Layer: 5
-  m_Name: Report
+  m_Name: Case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5775,11 +5772,11 @@ RectTransform:
   - {fileID: 1430228797}
   - {fileID: 1242024042}
   - {fileID: 930170263}
-  m_Father: {fileID: 1177012840}
+  m_Father: {fileID: 1323049988}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.00012207031}
+  m_AnchoredPosition: {x: 10.685303, y: -0.91693115}
   m_SizeDelta: {x: 832, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1268463368
@@ -6557,6 +6554,41 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -0.00003812061}
   m_SizeDelta: {x: 0, y: 889.64}
   m_Pivot: {x: 0, y: 1}
+--- !u!1 &1323049987
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1323049988}
+  m_Layer: 0
+  m_Name: Report
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1323049988
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1323049987}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -10.685303, y: 0.9170532, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1268463367}
+  - {fileID: 463308730}
+  - {fileID: 1337561720}
+  - {fileID: 1204739390}
+  m_Father: {fileID: 1177012840}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1326510759
 GameObject:
   m_ObjectHideFlags: 0
@@ -6728,11 +6760,11 @@ RectTransform:
   - {fileID: 433142991}
   - {fileID: 2049189903}
   - {fileID: 1085461496}
-  m_Father: {fileID: 1177012840}
+  m_Father: {fileID: 1323049988}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.00012207031}
+  m_AnchoredPosition: {x: 10.685303, y: -0.91693115}
   m_SizeDelta: {x: 832, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1337561721
@@ -8589,7 +8621,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
+        m_MethodName: 
         m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8597,7 +8629,7 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 1
+          m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1831642949}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
