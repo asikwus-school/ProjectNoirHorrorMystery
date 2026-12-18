@@ -1,0 +1,47 @@
+﻿title: Tomten_Day_3
+position: ???
+---
+-> What do you think about your colleagues and boss?
+   <<jump ansThink2>>
+-> What did you do after work on monday?
+   <<jump ansMonday2>>
+-> What is your biggest struggle at the time?
+   <<jump ansStruggle2>>
+-> Back
+   <<stop>>
+===
+
+title: ansThink2
+position: 
+---
+
+Tuva: “We get along great!” 
+Tuva: “Most of them are super nice.”
+Tuva: “The boss is doing his best to help me settle in here.”
+
+-> Next question
+<<jump Tomten_Day_3>>
+
+===
+
+title: ansMonday2
+position: 
+---
+
+Tuva: “Oh?” 
+Tuva: “Monday...”
+Tuva: “I think I stayed late to catch up on some work.”
+
+-> Next question
+<<jump Tomten_Day_3>>
+
+===
+title: ansStruggle2
+position:
+---
+
+Tuva: “I feel like my temper still can get the best of me sometimes...” 
+
+-> Next
+<<jump Tomten_Day_3>>
+===

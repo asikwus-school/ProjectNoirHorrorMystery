@@ -1,0 +1,47 @@
+﻿title: Skogsroe_Day_3
+position: ???
+---
+-> What do you think about your colleagues and boss?
+   <<jump ansThink3>>
+-> What did you do after work on monday?
+   <<jump ansMonday3>>
+-> What is your biggest struggle at the time?
+   <<jump ansStruggle3>>
+-> Back
+   <<stop>>
+===
+
+title: ansThink3
+position: 
+---
+
+Hilda: “Depends” 
+Hilda: “Some are cool enough.” 
+Hilda: “Some are not.”
+Hilda: “Boss though...”
+Hilda: “He kinda pisses me off sometimes...” 
+
+-> Next question
+<<jump Skogsroe_Day_3>>
+
+===
+title: ansMonday3
+position: 
+---
+
+Hilda: “I went home early.”
+Hilda: “Why do you ask?”
+
+-> Next question
+<<jump Skogsroe_Day_3>>
+
+===
+title: ansStruggle3
+position:
+---
+
+Hilda: “Sometimes I feel like I'll never really find a place for me here.” 
+
+-> Next
+<<jump Skogsroe_Day_3>>
+===

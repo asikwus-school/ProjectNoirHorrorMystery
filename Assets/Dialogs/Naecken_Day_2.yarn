@@ -11,19 +11,31 @@ position: -49,-54
 -> Back
    <<stop>>
 ===
-
 title: ansLike
 position: -356,64
 ---
 Nicolas: “I like their passion.” 
 Nicolas: “I feel like that's something we can connect over.” 
+Nicolas: “I also really enjoy your hot chocolate.”
 
--> Next
+-> Next question
+<<jump Naecken_Day_2>>
 
+-> What do you dislike about humans?
+<<jump ansDislike>>
+===
+
+title: ansDislike
+position: ???
+
+---
+Nicolas: “Their...”
+Nicolas: “Greed.”
+Nicolas: “I also do not like people not taking me seriously.”
+-> Next question
 <<jump Naecken_Day_2>>
 
 ===
-
 title: ansSociety
 position: 147,286
 ---
@@ -32,8 +44,7 @@ Nicolas: “For one, I enjoy the music of humans.”
 Nicolas: “Well, some of it...” 
 Nicolas: “I really like the fashion too.” 
 
--> Next
-
+-> Next question
 <<jump Naecken_Day_2>>
 
 ===
@@ -43,6 +54,7 @@ position: 257,73
 
 Nicolas: “What type of question is that?” 
 
--> Next
+-> Next question
 <<jump Naecken_Day_2>>
+
 ===

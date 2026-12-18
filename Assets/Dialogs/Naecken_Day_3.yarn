@@ -1,4 +1,50 @@
 ﻿title: Naecken_Day_3
+position: ???
 ---
-This is an example of a Yarn Spinner script. Write your dialogue here!
+-> What do you think about your colleagues and boss?
+   <<jump ansThink>>
+-> What did you do after work on monday?
+   <<jump ansMonday>>
+-> What is your biggest struggle at the time?
+   <<jump ansStruggle>>
+-> Back
+   <<stop>>
+===
+
+title: ansThink
+position: 
+---
+Nicolas: “They're nice.” 
+Nicolas: “I feel very understood here.” 
+Nicolas: “The boss though...” 
+Nicolas: “...Sometimes I feel like he does not listen to me.” 
+Nicolas: “Speaking of.” 
+Nicolas: “I've not seen him for a few days...” 
+
+-> Next question
+<<jump Naecken_Day_3>>
+
+===
+
+title: ansMonday
+position: 
+---
+
+Nicolas: “What?.” 
+Nicolas: “Why do you want to know that?” 
+Nicolas: “That is none of your business, I'm afraid.” 
+
+-> Next question
+<<jump Naecken_Day_3>>
+
+===
+title: ansStruggle
+position:
+---
+
+Nicolas: “Boss never offer me any music realted jobs.” 
+Nicolas: “Even though that is all I've asked for...” 
+
+-> Next
+<<jump Naecken_Day_3>>
 ===

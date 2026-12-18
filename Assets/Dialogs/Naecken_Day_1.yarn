@@ -1,6 +1,5 @@
 ﻿title: Naecken_Day_1
 position: -32,-103
-
 ---
 -> What are you most know for?  
    <<jump ansKnown>>
@@ -17,15 +16,32 @@ position: -418,107
 ---
 Nicolas: “Oh. Uh.” 
 Nicolas: “For playing violin, I guess?”
-Nicolas: “I used to play it it to lure humans into the water...” 
+Nicolas: “That I used to play it it to lure humans into the water...” 
 <<if $NMood < $MoodLimit>>
 <<set $NMood += 1>>
 <<endif>>
 
 <<if $NMood > 3 >>
 <<endif>>
--> Next
+
+-> Next question
 <<jump Naecken_Day_1>>
+
+-> What do humans get wrong about you in stories?
+<<jump ansStories>>
+===
+
+title: ansStories
+position: ???
+
+---
+Nicolas: “That I could only drown people.”
+Nicolas: “I actually had quiet a few...”
+Nicolas: “Methods.”
+
+-> Next question
+<<jump Naecken_Day_1>>
+
 
 ===
 
@@ -35,8 +51,22 @@ position: -63,239
 Nicolas: “Well, I'm able to enchant people with my music.”
 Nicolas: “I can also shapeshift.” 
 Nicolas: “Most people think that's cool?” 
--> Next
 
+-> Next question
+<<jump Naecken_Day_1>>
+
+-> How do you control your abilities when you're angry?
+<<jump ansAngry>>
+===
+
+title: ansAngry
+position: ???
+
+---
+Nicolas: “?”
+Nicolas: “What is that supposed to mean...”
+
+-> Next question
 <<jump Naecken_Day_1>>
 
 ===
@@ -46,7 +76,21 @@ position: 316,128
 
 Nicolas: “Not really...” 
 Nicolas: “It was pretty lonely.”
--> Next
+-> Next question
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 <<jump Naecken_Day_1>>
+
+-> What is the worst thing you've ever done?
+<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
+<<jump ansWorst>>
+===
+
+title: ansWorst
+position: ???
+
+---
+Nicolas: “That's something I'm not comfortable talking about.”
+-> Next question
+<<jump Naecken_Day_1>>
+
 ===
