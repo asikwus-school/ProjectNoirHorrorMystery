@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: GOOD END
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
+  m_sharedMaterial: {fileID: -9050049106173196475, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -203,8 +203,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72
-  m_fontSizeBase: 72
+  m_fontSize: 90
+  m_fontSizeBase: 90
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -419,8 +419,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Return to start
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
+  m_sharedMaterial: {fileID: -9050049106173196475, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -622,15 +622,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You pointed out N as the culprit. He seemed surprised at the accusation
-    at first, trying to deny being involved. But after you explain your reasoning,
-    he seems to understand there is no escaping this. His face goes blank. \r\n\r\n\u201CShe
-    broke my violin\u201D, he whispers. There is a tense silence in the room. \r\n\r\n\u201CShe
-    broke it!\u201D, he exclaims louder. Eyes full of rage.  \r\n\r\nN got apprehended
-    and locked away for some time. You were right about N being the murderer."
+  m_text: "You pointed out Nicoals as the culprit. He seemed surprised at first,
+    trying to deny being involved. But after you explain your reasoning, he seems
+    to understand there is no escaping this. \n\nHe gets taken away and you, aswell
+    as the other two, go home for the day.\n\nYou successfully called out the murderer.\nReady
+    for your next case?\n\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
+  m_sharedMaterial: {fileID: -9050049106173196475, guid: 61f373e6cb44eb44ba3ebde9c56cfa9a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -654,14 +653,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -822,8 +821,8 @@ Camera:
   m_GameObject: {fileID: 1520036341}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.06666667, g: 0.10546312, b: 0.16470589, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
