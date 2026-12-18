@@ -1,6 +1,7 @@
 ﻿title: Naecken_Day_3
-position: ???
+position: -49,-54
 ---
+<<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 -> What do you think about your colleagues and boss?
    <<jump ansThink>>
 -> What did you do after work on monday?

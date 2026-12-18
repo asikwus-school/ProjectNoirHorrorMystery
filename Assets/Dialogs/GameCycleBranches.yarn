@@ -5,7 +5,7 @@
     <<elseif $currentGameCycle == 2>>
     <<jump Naecken_Day_2>>
     <<elseif $currentGameCycle == 3>>
-    <<jump Neacken_Day_3>>
+    <<jump Naecken_Day_3>>
 <<endif>>
 ===
 title: Tomten

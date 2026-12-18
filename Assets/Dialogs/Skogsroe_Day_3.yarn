@@ -1,6 +1,7 @@
 ﻿title: Skogsroe_Day_3
 position: -128,-214
 ---
+<<mark_interrogation_done "Interrogation Manager" "Monster 3">>
 -> What do you think about your colleagues and boss?
    <<jump ansThink3>>
 -> What did you do after work on monday?
