@@ -24,7 +24,7 @@ Nicolas: “I used to play it it to lure humans into the water...”
 
 <<if $NMood > 3 >>
 <<endif>>
--> Trust
+-> Next
 <<jump Naecken_Day_1>>
 
 ===

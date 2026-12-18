@@ -1,49 +1,45 @@
 title: Tomten_Day_2
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 2">>
--> Ask about the mug
-   <<jump ansMug2>>
--> Ask about the glove
-   <<jump ansGlove2>>
--> AAsk about the cord
-   <<jump ansCord2>>
+-> What do you like about humans?
+   <<jump ansLike2>>
+-> What is the most exciting thing about joining human society?
+   <<jump ansSociety2>>
+-> Do you still feel a need to hurt humans?
+   <<jump ansHurt2>>
 -> Back
    <<stop>>
 ===
 
-title: ansMug2
+title: ansLike2
 position: -417,119
 ---
-T: “What?”
-T: “Well, the mug is not familiar to me…” 
-T: “So most likely Janes? But...”
-T: “I didn’t think Jane liked chocolate… She basically bullied me into drinking coffee like everyone else.” 
+Tuva: “Ooh!”
+Tuva: “A lot of thing's!” 
+Tuva: “They're very hardworking and honest.”
+Tuva: “Well. At least some of them.” 
 
--> Next question
+-> Next
 <<jump Tomten_Day_2>>
 ===
-title: ansGlove2
+title: ansSociety2
 position: -63,239
 ---
-T: “Oh!” 
-T: “That’s mine! I’ve been looking for that!”
-T: “Wait…” 
-T: “You found it in her office? She must have stolen it… Can I have it back?”
--> Not yet its evidence
-T: “Oh, right.” 
+Tuva: “Hmmm...” 
+Tuva: “I like being part of your traditions a lot.”
+Tuva: “I think they're a lot of fun!” 
 
 -> Next
 
 <<jump Tomten_Day_2>>
 
 ===
-title: ansCord2
+title: ansHurt2
 position: 316,128
 ---
 
-T: “Hmm… ”
-T: “I think H tossed it in there a couple days ago when we were getting lunch together.” 
-T: “Apparently Jane had asked for it.” 
+Tuva: “Why would you ask something like that?"
+Tuva: “Obviously not!"
 
 -> Next
 <<jump Tomten_Day_2>>

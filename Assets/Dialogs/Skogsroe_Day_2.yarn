@@ -1,56 +1,45 @@
 ﻿title: Skogsroe_Day_2
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 3">>
--> Ask about the mug
-   <<jump ansMug3>>
--> Ask about the glove
-   <<jump ansGlove3>>
--> Ask about the cord
-   <<jump ansCord3>>
+-> What do you like about humans?
+   <<jump ansLike3>>
+-> What is the most exciting thing about joining human society?
+   <<jump ansSociety3>>
+-> Do you still feel a need to hurt humans?
+   <<jump ansHurt3>>
 -> Back
    <<stop>>
 ===
 
-title: ansMug3
+title: ansLike3
 position: -417,119
 ---
-H: “I don’t know.”
-H: “As I’ve said. I didn’t know Jane that well, sorry.” 
+Hilda: “I don’t know.”
+Hilda: “Still not a fan of men.” 
+Hilda: “However I really like women.”
 
--> Next question
+-> Next
 <<jump Skogsroe_Day_2>>
 ===
-title: ansGlove3
+title: ansSociety3
 position: -63,239
 ---
-H: “That’s T’s.”
-H: “Obviously.” 
-H: “Do you seriously need to ask? Weird with it being in her office, though.”
+Hilda: “Probably that people view me as more of an equall now.”
+Hilda: “Correction:”
+Hilda: "Some people.”
 
 -> Next
 
 <<jump Skogsroe_Day_2>>
 
 ===
-title: ansCord3
+title: ansHurt3
 position: 316,128
 ---
 
-H: “A cord?” 
-H: “Another ‘clue’ of yours?” 
-
--> Trust
-<<jump Skogsroe_Day_2>>
--> Press T said you threw it in there
-<<jump ansCordPress>>
-===
-
-title: ansCordPress
-position: -2,-237
-
----
-
-H: “Oh. Maybe I did. So what?”
+Hilda: “You know what...” 
+Hilda: “Nevermind.” 
+Hilda: “Weird question.” 
 
 -> Next
 <<jump Skogsroe_Day_2>>

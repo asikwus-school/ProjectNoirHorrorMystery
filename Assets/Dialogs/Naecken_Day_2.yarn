@@ -2,53 +2,21 @@ title: Naecken_Day_2
 position: -49,-54
 ---
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
--> Ask about mug of hot chocolate 
-   <<jump ansMug>>
--> Ask about glove 
-   <<jump ansGlove>>
--> Ask about cord 
-   <<jump ansCord>>
+-> What do you like about humans?
+   <<jump ansLike>>
+-> What is the most exciting thing about joining human society?
+   <<jump ansSociety>>
+-> Do you still feel a need to hurt humans?
+   <<jump ansHurt>>
 -> Back
    <<stop>>
 ===
 
-title: ansMug
+title: ansLike
 position: -356,64
 ---
-N: “A mug? Probably Janes?” 
-N: “Sorry. I don’t know what else to say about this…” 
-<<if $NMood < $MoodLimit>>
-   <<set $NMood += 1>>
-<<endif>>
-
-<<if $NMood > 3 >>
-<<endif>>
--> Trust
-<<jump Naecken_Day_2>>
--> Press “I’ve heard you’ve hung out with her after hours sometimes.”
-<<jump ansHangout>>
--> Lie “I’ve heard you and Jane got into a fight recently”
-<<jump ansFight>>
-===
-
-title: ansHangout
-position: -208,294
-
----
-N: “Oh… Yeah. Sometimes.”
-N: “We both liked music so, we practiced together.”
-
--> Next
-<<jump Naecken_Day_2>>
-
-===
-
-title: ansFight
-position: -50,-278
-
----
-N: “What!? Who said that?” 
-N: “That’s a lie! We never fought.”
+Nicolas: “I like their passion.” 
+Nicolas: “I feel like that's something we can connect over.” 
 
 -> Next
 
@@ -56,24 +24,25 @@ N: “That’s a lie! We never fought.”
 
 ===
 
-title: ansGlove
+title: ansSociety
 position: 147,286
 ---
-N: “That must belong to T, right?” 
-N: “You know, with her being Gårdstomten?” 
+Nicolas: “A few thing's, i think.” 
+Nicolas: “For one, I enjoy the music of humans.” 
+Nicolas: “Well, some of it...” 
+Nicolas: “I really like the fashion too.” 
 
 -> Next
 
 <<jump Naecken_Day_2>>
 
 ===
-title: ansCord
+title: ansHurt
 position: 257,73
 ---
 
-N: “It looks familiar… But I can’t remember why.” 
+Nicolas: “What type of question is that?” 
 
 -> Next
 <<jump Naecken_Day_2>>
 ===
-
