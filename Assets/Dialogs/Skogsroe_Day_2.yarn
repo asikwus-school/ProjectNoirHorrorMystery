@@ -16,7 +16,7 @@ position: -417,119
 ---
 Hilda: “I don’t know.”
 Hilda: “Still not a fan of men.” 
-Hilda: “However I really like women.”
+Hilda: “However, I really like women.”
 
 -> Next
 <<jump Skogsroe_Day_2>>
@@ -24,8 +24,8 @@ Hilda: “However I really like women.”
 title: ansSociety3
 position: -63,239
 ---
-Hilda: “Probably that people view me as more of an equall now.”
-Hilda: “Correction:”
+Hilda: “Probably that people view me as more of an equal now.”
+Hilda: “Correction;”
 Hilda: "Some people.”
 
 -> Next

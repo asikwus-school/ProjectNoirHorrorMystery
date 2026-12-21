@@ -77,6 +77,7 @@ position: 316,128
 Nicolas: “Not really...” 
 Nicolas: “It was pretty lonely.”
 -> Next question
+
 <<mark_interrogation_done "Interrogation Manager" "Monster 1">>
 <<jump Naecken_Day_1>>
 
